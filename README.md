@@ -28,8 +28,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,python,javascript,typescript,react,nodejs,postgres,aws,git,github&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=cpp,python,javascript,typescript,react,nodejs,postgres,aws,git,github&theme=light" alt="C++, Python, JavaScript, TypeScript, React, Node.js, PostgreSQL, AWS, Git, and GitHub" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,python,html,css,javascript,typescript,react,nodejs,postgres,aws,git,github&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=cpp,python,html,css,javascript,typescript,react,nodejs,postgres,aws,git,github&theme=light" alt="C++, Python, HTML, CSS, JavaScript, TypeScript, React, Node.js, PostgreSQL, AWS, Git, and GitHub" />
   </picture>
 </div>
 
@@ -39,16 +39,18 @@
 
 An AI-powered education and career platform in development, focused on helping learners navigate their next steps.
 
+[Visit Scholaris](https://scholaris-eje4.onrender.com)
+
 ## GitHub activity
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AtharvaBhargude&show_icons=true&hide_border=true&theme=github_dark" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=AtharvaBhargude&show_icons=true&hide_border=true&theme=default" alt="GitHub statistics for AtharvaBhargude" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AtharvaBhargude&theme=github_dark" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AtharvaBhargude&theme=github" alt="GitHub statistics for AtharvaBhargude" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AtharvaBhargude&layout=compact&hide_border=true&theme=github_dark" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AtharvaBhargude&layout=compact&hide_border=true&theme=default" alt="Most-used languages for AtharvaBhargude" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AtharvaBhargude&theme=github_dark" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AtharvaBhargude&theme=github" alt="Most-used languages for AtharvaBhargude" />
   </picture>
   <br />
   <picture>
