@@ -27,10 +27,17 @@
 ## Tech
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,python,react,html,css,js,mysql,mongodb,aws,git,github&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=cpp,python,react,html,css,js,mysql,mongodb,aws,git,github&theme=light" alt="C++, Python, React, HTML, CSS, JavaScript, MySQL, MongoDB, AWS, Git, and GitHub" />
-  </picture>
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" />
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" />
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" />
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" />
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" />
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" />
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" />
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" />
+  <img width="48" height="48" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" />
 </div>
 
 ## Featured project
