@@ -2,7 +2,7 @@
 
 <img src="./assets/ascii_profile.gif" width="420" alt="Animated ASCII portrait of Atharva" />
 
-<sub>Portrait generated from <code>atharva.jpeg</code>. See <a href="./SETUP.md">SETUP.md</a>.</sub>
+
 
 <h1>Atharva Bhargude</h1>
 
