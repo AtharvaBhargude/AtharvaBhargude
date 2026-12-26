@@ -28,8 +28,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,python,html,css,javascript,typescript,react,nodejs,postgres,aws,git,github&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=cpp,python,html,css,javascript,typescript,react,nodejs,postgres,aws,git,github&theme=light" alt="C++, Python, HTML, CSS, JavaScript, TypeScript, React, Node.js, PostgreSQL, AWS, Git, and GitHub" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,python,react,html,css,js,mysql,mongodb,aws,git,github&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=cpp,python,react,html,css,js,mysql,mongodb,aws,git,github&theme=light" alt="C++, Python, React, HTML, CSS, JavaScript, MySQL, MongoDB, AWS, Git, and GitHub" />
   </picture>
 </div>
 
